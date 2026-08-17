@@ -1,0 +1,150 @@
+[
+  {
+    "op": "fill_rect",
+    "x": 4,
+    "y": 6,
+    "width": 23,
+    "height": 20,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 8,
+    "y": 4,
+    "width": 15,
+    "height": 24,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_circle",
+    "cx": 24,
+    "cy": 11,
+    "r": 2,
+    "color": "#0b0e14ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 4,
+    "y": 6,
+    "width": 23,
+    "height": 20,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 8,
+    "y": 4,
+    "width": 15,
+    "height": 24,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_circle",
+    "cx": 24,
+    "cy": 11,
+    "r": 2,
+    "color": "#0b0e14ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 4,
+    "y": 6,
+    "width": 23,
+    "height": 20,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 8,
+    "y": 4,
+    "width": 15,
+    "height": 24,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_circle",
+    "cx": 24,
+    "cy": 11,
+    "r": 2,
+    "color": "#0b0e14ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 4,
+    "y": 6,
+    "width": 23,
+    "height": 20,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 8,
+    "y": 4,
+    "width": 15,
+    "height": 24,
+    "color": "#5ef38cff"
+  },
+  {
+    "op": "fill_circle",
+    "cx": 24,
+    "cy": 11,
+    "r": 2,
+    "color": "#0b0e14ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 20,
+    "y": 13,
+    "width": 9,
+    "height": 3,
+    "color": "#0b0e14ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 19,
+    "y": 13,
+    "width": 10,
+    "height": 7,
+    "color": "#0b0e14ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 20,
+    "y": 13,
+    "width": 9,
+    "height": 3,
+    "color": "#0b0e14ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 13,
+    "y": 8,
+    "width": 6,
+    "height": 4,
+    "color": "#b1ffc5ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 13,
+    "y": 8,
+    "width": 6,
+    "height": 4,
+    "color": "#b1ffc5ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 13,
+    "y": 8,
+    "width": 6,
+    "height": 4,
+    "color": "#b1ffc5ff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 13,
+    "y": 8,
+    "width": 6,
+    "height": 4,
+    "color": "#b1ffc5ff"
+  }
+]
